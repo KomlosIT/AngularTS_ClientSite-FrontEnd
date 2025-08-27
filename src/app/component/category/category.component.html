@@ -1,0 +1,137 @@
+<p>Category List</p>
+<!-- Button trigger modal CRUD  -->
+<button
+  type="button"
+  class="btn btn-primary"
+  data-bs-toggle="modal"
+  data-bs-target="#staticBackdrop"
+  style="float: right"
+>
+  Add New
+</button>
+
+<!-- End Modal Button -->
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">No</th>
+      <th scope="col">Category ID</th>
+      <th scope="col">Category Name Kh</th>
+      <th scope="col">Category Name En</th>
+      <th scope="col">Inactive</th>
+      <th scope="col">Create By</th>
+      <th scope="col">Create Date</th>
+      <th scope="col">Last Update By</th>
+      <th scope="col">Last Update Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let cat of categories; let i = index">
+      <th scope="row">{{ i + 1 }}</th>
+      <td>{{ cat.categoryID }}</td>
+      <td>{{ cat.categoryNameKh }}</td>
+      <td>{{ cat.categoryNameEn }}</td>
+      <td>{{ cat.inactive }}</td>
+      <td>{{ cat.createBy }}</td>
+      <td>{{ cat.createDate }}</td>
+      <td>{{ cat.lastUpdateBy }}</td>
+      <td>{{ cat.lastUpdateDate }}</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Modal CRUD -->
+<!-- function Create -->
+<div
+  class="modal fade"
+  id="staticBackdrop"
+  data-bs-backdrop="static"
+  data-bs-keyboard="false"
+  tabindex="-1"
+  aria-labelledby="staticBackdropLabel"
+  aria-hidden="true"
+>
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="staticBackdropLabel">Modal title</h1>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+          aria-label="Close"
+        ></button>
+      </div>
+
+      <div>
+        <form class="row g-5">
+          <fieldset disabled>
+            <div class="mb-3">
+              <label for="disabledTextInput" class="form-label"
+                >Category ID</label
+              >
+              <input
+                type="text"
+                id="disabledTextInput"
+                class="form-control"
+                placeholder="Disabled input"
+              />
+            </div>
+          </fieldset>
+          <div class="col-md-6">
+            <label for="inputEmail4" class="form-label">Email</label>
+            <input type="email" class="form-control" id="inputEmail4" />
+          </div>
+          <div class="col-md-6">
+            <label for="inputPassword4" class="form-label">Password</label>
+            <input type="password" class="form-control" id="inputPassword4" />
+          </div>
+          <div class="col-12">
+            <label for="inputAddress" class="form-label">Address</label>
+            <input
+              type="text"
+              class="form-control"
+              id="inputAddress"
+              placeholder="1234 Main St"
+            />
+          </div>
+          <div class="col-12">
+            <label for="inputAddress2" class="form-label">Address 2</label>
+            <input
+              type="text"
+              class="form-control"
+              id="inputAddress2"
+              placeholder="Apartment, studio, or floor"
+            />
+          </div>
+          <div class="col-md-6">
+            <label for="inputCity" class="form-label">City</label>
+            <input type="text" class="form-control" id="inputCity" />
+          </div>
+
+          <div class="col-md-2">
+            <label for="inputZip" class="form-label">Zip</label>
+            <input type="text" class="form-control" id="inputZip" />
+          </div>
+          <div class="col-12">
+            <select name="" id="">
+              <option selected value="">Status</option>
+              <option value="">Active</option>
+              <option value="">Inactive</option>
+            </select>
+          </div>
+        </form>
+      </div>
+
+      <div class="modal-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+          Close
+        </button>
+        <button type="button" class="btn btn-primary">Save</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- End Modal -->

@@ -1,0 +1,198 @@
+<!-- Bootstrap CSS -->
+<h1>Purchaser</h1>
+<link
+  href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css"
+  rel="stylesheet"
+/>
+
+<!-- Trigger Button -->
+<div class="container mt-5 text-center">
+  <button
+    type="button"
+    class="btn btn-primary"
+    data-bs-toggle="modal"
+    data-bs-target="#orderModal"
+  >
+    Open Wholesale Product Order
+  </button>
+</div>
+
+<!-- Modal Structure -->
+<div
+  class="modal fade"
+  id="orderModal"
+  tabindex="-1"
+  aria-labelledby="orderModalLabel"
+  aria-hidden="true"
+>
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="orderModalLabel">
+          Wholesale Product Order
+        </h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="modal-body">
+        <!-- Form Inside Modal -->
+        <form>
+          <fieldset class="border p-4 rounded">
+            <legend class="w-auto px-2">Purchaser's Information</legend>
+
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <label for="firstName" class="form-label">First Name</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="firstName"
+                  name="firstName"
+                  placeholder="First"
+                  required
+                />
+              </div>
+              <div class="col-md-6">
+                <label for="lastName" class="form-label">Last Name</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="lastName"
+                  name="lastName"
+                  placeholder="Last"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="company" class="form-label">Company Name</label>
+              <input
+                type="text"
+                class="form-control"
+                id="company"
+                name="company"
+                placeholder="Description"
+              />
+            </div>
+
+            <div class="row mb-3">
+              <div class="col-md-6">
+                <i class="fas fa-flag"></i>
+                <label for="phone" class="form-label">Phone Number</label>
+                <input
+                  type="tel"
+                  class="form-control"
+                  id="phone"
+                  name="phone"
+                  placeholder="+40712 034 567"
+                />
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">Email</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  name="email"
+                  placeholder="person@example.com"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Address</label>
+              <input
+                type="text"
+                class="form-control mb-2"
+                name="address1"
+                placeholder="Address line 1"
+              />
+              <input
+                type="text"
+                class="form-control mb-2"
+                name="address2"
+                placeholder="Address line 2"
+              />
+              <div class="row">
+                <div class="col-md-4">
+                  <input
+                    type="text"
+                    class="form-control"
+                    name="city"
+                    placeholder="City"
+                  />
+                </div>
+                <div class="col-md-4">
+                  <input
+                    type="text"
+                    class="form-control"
+                    name="region"
+                    placeholder="Region"
+                  />
+                </div>
+                <div class="col-md-4">
+                  <input
+                    type="text"
+                    class="form-control"
+                    name="zip"
+                    placeholder="Postal / Zip Code"
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="mb-3">
+              <label for="country" class="form-label">Country</label>
+              <select class="form-select" name="country" id="country">
+                <option selected>Romania</option>
+                <option>United States</option>
+                <option>Canada</option>
+                <option>Germany</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label"
+                >Is the shipping information the same as the purchaser's
+                information above?</label
+              >
+              <div>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    id="sameYes"
+                    name="sameShipping"
+                    value="true"
+                  />
+                  <label class="form-check-label" for="sameYes">Yes</label>
+                </div>
+                <div class="form-check form-check-inline">
+                  <input
+                    class="form-check-input"
+                    type="radio"
+                    id="sameNo"
+                    name="sameShipping"
+                    value="false"
+                  />
+                  <label class="form-check-label" for="sameNo">No</label>
+                </div>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Next</button>
+          </fieldset>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS Bundle with Popper -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
